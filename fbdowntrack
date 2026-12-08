@@ -1,8 +1,8 @@
 #!/bin/bash
 ##
-# Author: Benno K.
-# Email: benno@xyz.de
-# Github: https://www.github.com/Benno-K
+# Author: Himbeertoni
+# Email: Toni.Himbeer@fn.de
+# Repos: https://codeberg.org/Himbeertoni
 # 
 # This script is available for
 # public use under GPL V3 (see
@@ -100,7 +100,6 @@ fi
 
 log2search="/home/pi/fblogs/fblog-$(date -d $reportday +%Y).log"
 #cat <<EOI
-###DBG: debug exit
 #  mode=$mode
 #  trackdir=$trackdir
 #  tracklog=$tracklog
